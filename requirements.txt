@@ -1,0 +1,18 @@
+# Core RAG dependencies
+langchain==0.1.0
+langchain-community==0.0.13
+langchain-openai==0.0.2
+
+# Vector store
+chromadb==0.4.22
+
+# Document processing
+pypdf==4.0.1
+python-docx==1.1.0
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
+
+# Optional: Local embeddings (if not using OpenAI)
+sentence-transformers==2.3.1
